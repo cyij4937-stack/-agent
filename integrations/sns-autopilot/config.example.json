@@ -1,0 +1,20 @@
+{
+  "_안내": "이 파일을 복사해 config.json 으로 이름을 바꾸고, 쓰는 플랫폼의 값만 채우세요. 비워 둔 플랫폼은 '1분 올리기' 방식으로 동작합니다. config.json 은 비밀번호와 같으니 남에게 보내지 마세요.",
+  "telegram": {
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "discord": {
+    "webhook_url": ""
+  },
+  "instagram": {
+    "ig_user_id": "",
+    "access_token": "",
+    "graph_version": ""
+  },
+  "facebook": {
+    "page_id": "",
+    "page_access_token": "",
+    "graph_version": ""
+  }
+}
