@@ -5,7 +5,7 @@ const path = require('path');
 
 const dir = __dirname;
 const img = (f) => 'data:image/png;base64,' + fs.readFileSync(path.join(dir, 'src', f)).toString('base64');
-const MODEL = img('model.png');
+const MODEL = img('model_clean.png');
 const OUT = path.join(dir, 'cards');
 fs.mkdirSync(OUT, { recursive: true });
 
