@@ -6,7 +6,6 @@ const path = require('path');
 const dir = __dirname;
 const img = (f) => 'data:image/png;base64,' + fs.readFileSync(path.join(dir, 'src', f)).toString('base64');
 const MODEL = img('model.png');
-const PRODUCT = img('product.png');
 const OUT = path.join(dir, 'cards');
 fs.mkdirSync(OUT, { recursive: true });
 
@@ -38,25 +37,22 @@ const cards = [
   <p>바르는 순간, 촉촉한 보습 광채</p></div>
   <div class="page">01 / 03</div>`,
 
-  // 2. 제품 + 임상 결과
+  // 2. 임상 결과 (제품 이미지 없이 타이포만)
   `${base}<style>
   .wrap{position:absolute;inset:0;padding:110px 72px}
   .tag{font-size:28px;font-weight:700;color:#C9776B;letter-spacing:3px}
   h2{margin-top:22px;font-size:66px;line-height:1.3;font-weight:900}
-  .prod{position:absolute;right:40px;top:430px;width:520px;height:540px;border-radius:50%;background:radial-gradient(circle,#fff 0%,#F6E3DC 70%);display:flex;align-items:center;justify-content:center}
-  .prod img{width:400px;height:auto;image-rendering:auto}
-  .stat{position:absolute;left:72px;top:500px}
-  .stat small{display:block;font-size:30px;font-weight:700;color:#6B4F4B}
-  .num{font-size:200px;font-weight:900;color:#C9776B;line-height:1;letter-spacing:-6px}
-  .num span{font-size:90px}
-  .stat b{display:block;font-size:44px;font-weight:900;margin-top:6px}
+  .ring{position:absolute;left:50%;top:470px;transform:translateX(-50%);width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,#fff 0%,#F6E3DC 72%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .ring small{font-size:32px;font-weight:700;color:#6B4F4B}
+  .num{font-size:230px;font-weight:900;color:#C9776B;line-height:1;letter-spacing:-8px;margin:6px 0}
+  .num span{font-size:100px;letter-spacing:0}
+  .ring b{font-size:50px;font-weight:900}
   .note{position:absolute;left:72px;right:72px;bottom:120px;font-size:22px;line-height:1.6;color:#9C7F79}
   </style>
-  <div class="wrap"><div class="tag">SKIN BALM</div>
-  <h2>콜라겐으로 채워<br>탄탄하게, 환하게</h2></div>
-  <div class="stat"><small>인체적용시험 결과</small><div class="num">150<span>%</span></div><b>보습 개선*</b></div>
-  <div class="prod"><img src="${PRODUCT}"></div>
-  <div class="note">* [시험기관] / [시험기간] / [대상 n명] 인체적용시험 결과이며, 개인에 따라 차이가 있을 수 있습니다.</div>
+  <div class="wrap"><div class="tag">CLINICAL TEST</div>
+  <h2>콜라겐으로 채워<br>촉촉하게, 환하게</h2></div>
+  <div class="ring"><small>인체적용시험 결과</small><div class="num">112<span>%</span></div><b>보습 개선*</b></div>
+  <div class="note">* 피엔케이피부임상연구센타㈜ 인체적용시험 결과이며, 개인에 따라 차이가 있을 수 있습니다.</div>
   <div class="brand">SKIN BALM</div><div class="page">02 / 03</div>`,
 
   // 3. 사용법 + CTA
